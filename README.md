@@ -1,11 +1,11 @@
 <img align="right" height="500em" src="https://raw.githubusercontent.com/gist/rafaelsgomes/54cae6fe1d3b7ca3365d9d5956dcec07/raw/c4511ccdd528a5f493245582be5825419433eacd/githubcard.svg"/>
 <h1 align="left">Hi <img src="https://emojipedia-us.s3.amazonaws.com/source/skype/289/victory-hand_270c-fe0f.png" width="30px">, I'm Rafael Gomes</h1>
 
-- 🔥 Backend Developer
+- 🔥 Fullstack Developer
 
 - 👨‍💻 All of my projects are available at [rafaelsgomes](https://github.com/rafaelsgomes)
 
-- 💬 Ask me about **JavaScript, Node.JS, Typescript, SQL, TypeOrm, PrismaOrm, Tests, Jest, Vitest, CI/CD, TDD, SOLID**
+- 💬 Ask me about **JavaScript, Node.Js, ReactJs, Vite, Next.Js, Typescript, SQL, TypeOrm, PrismaOrm, Tests, Jest, Vitest, CI/CD, TDD, SOLID**
 
 - 📫 How to reach me: [contato@rafaelsgomes.com](mailto:contato@rafaelsgomes.com)
 
