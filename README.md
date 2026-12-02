@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./assets/rafael-gomes.webp" width="240" alt="Rafael Gomes">
-</p>
-
 <h1 align="center">Rafael Gomes</h1>
 
 <p align="center">
